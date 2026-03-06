@@ -38,7 +38,7 @@ I am currently working at **Invisor Consulting Services**, where I continue to i
 
 ### Frontend
 
-`HTML` `CSS` `Bootstrap` `Tailwind CSS` `JavaScript` `jQuery` `AJAX` `React`
+`HTML` `CSS` `Bootstrap` `Tailwind CSS` `JavaScript` `jQuery` `AJAX`
 
 ### Design & UI
 
